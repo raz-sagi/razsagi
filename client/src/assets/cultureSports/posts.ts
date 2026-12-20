@@ -37,6 +37,7 @@ import post35 from "../images/cultureS/post35.png"
 import post36 from "../images/cultureS/post36.png"
 import post37 from "../images/cultureS/post37.png"
 
+
 export const Cposts: iPost[] = [
     {
         id: 0,
