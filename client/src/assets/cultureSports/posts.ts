@@ -36,11 +36,22 @@ import post34 from "../images/cultureS/post34.png"
 import post35 from "../images/cultureS/post35.png"
 import post36 from "../images/cultureS/post36.png"
 import post37 from "../images/cultureS/post37.png"
-
+import post38 from "../images/cultureS/post38.jpg"
 
 export const Cposts: iPost[] = [
     {
         id: 0,
+        type: 'img',
+        src: post38,
+        description: `בהתחלה חשבתי ש"המתחם", אזור הבילוי והפנאי החדש שהקמנו בכניסה לשוק, יהיה פתוח לציבור רק בימי רביעי, חמישי ושישי עד סגירת השוק.
+לאור הצלחתו, "המתחם" פתוח החל מיום ב' ועד יום ו' עם סגירת השוק.
+המתחם פועל בין השעות 11:00 ל-23:00.
+תבואו, תאכלו, תשתו, תשמחו ותיהנו.
+ממשיכים לפעול, למענכם.`,
+        date: '29 בנובמבר, 2026'
+    },
+    {
+        id: 1,
         type: 'img',
         src: post37,
         description: `ניהול עיר הוא לא רק להתחיל דברים חדשים. הוא גם לקחת פרויקטים שהחלו לפני שנים, תחת ההנהגה הקודמת, לקדם אותם, לאשר אותם ולהוציא אותם לפועל.
@@ -51,7 +62,7 @@ export const Cposts: iPost[] = [
         link: "https://www.facebook.com/reel/1119748587529085"
     },
     {
-        id: 1,
+        id: 2,
         type: 'img',
         src: post36,
         description: `מאות תושבי העיר הגיעו לאירוע הפתיחה של חודש האזרח הוותיק!
@@ -64,7 +75,7 @@ export const Cposts: iPost[] = [
         date: '10 בנובמבר, 2026'
     },
     {
-        id: 2,
+        id: 3,
         type: 'img',
         src: post35,
         description: `המפגש השנתי לחגיגות חג הסיגד, ממלא את הלב התרגשות והודיה.
@@ -81,7 +92,7 @@ export const Cposts: iPost[] = [
         date: '8 בנובמבר, 2026'
     },
     {
-        id: 3,
+        id: 4,
         type: 'img',
         src: post34,
         description: `ביקשתם חול לאימונים לקראת גיוס.
@@ -92,7 +103,7 @@ export const Cposts: iPost[] = [
         date: '26 באוקטובר, 2026'
     },
     {
-        id: 4,
+        id: 5,
         type: 'img',
         src: post33,
         description: `איזה כיף היה!
@@ -104,7 +115,7 @@ export const Cposts: iPost[] = [
         date: '23 באוקטובר, 2026'
     },
     {
-        id: 5,
+        id: 6,
         type: 'img',
         src: post32,
         description: `ראש העין – עיר של קהילות, נתינה וחיבורים!
@@ -119,7 +130,7 @@ export const Cposts: iPost[] = [
         date: '21 באוקטובר, 2026'
     },
     {
-        id: 6,
+        id: 7,
         type: 'img',
         src: post31,
         description: `הבוקר נכחתי באירוע ספורט ייחודי בהובלת מחלקת הספורט בעירייה.
@@ -134,7 +145,7 @@ export const Cposts: iPost[] = [
         date: '19 באוקטובר, 2026'
     },
     {
-        id: 7,
+        id: 8,
         type: 'img',
         src: post30,
         description: `מועדים לשמחה,
@@ -153,7 +164,7 @@ export const Cposts: iPost[] = [
         date: '30 בספטמבר, 2026'
     },
     {
-        id: 8,
+        id: 9,
         type: 'img',
         src: post29,
         description: `בוקר טוב ומועדים לשמחה,
@@ -167,7 +178,7 @@ export const Cposts: iPost[] = [
         link: "https://www.facebook.com/reel/2183093205602897"
     },
     {
-        id: 9,
+        id: 10,
         type: 'img',
         src: post28,
         description: `אתמול יצאנו לדרך עם סבב מקיף של תיקון ושדרוג מתקני הכושר ברחבי העיר, כדי להבטיח לכם מרחב ספורט נגיש, בטוח ומזמין.
@@ -182,7 +193,7 @@ export const Cposts: iPost[] = [
         date: '16 בספטמבר, 2026'
     },
     {
-        id: 10,
+        id: 11,
         type: 'img',
         src: post27,
         description: `איזה בוקר מעורר השראה!
@@ -197,7 +208,7 @@ export const Cposts: iPost[] = [
         date: '9 בספטמבר, 2026'
     },
     {
-        id: 11,
+        id: 12,
         type: 'img',
         src: post26,
         description: `לפני שנה וחצי היה כאן רק חול 
@@ -212,7 +223,7 @@ export const Cposts: iPost[] = [
         date: '6 בספטמבר, 2026'
     },
     {
-        id: 12,
+        id: 13,
         type: 'img',
         src: post25,
         description: `בניית אולם הספורט של אלומות רחל, הייתה צריכה להסתיים בשנת 2020.
@@ -225,7 +236,7 @@ export const Cposts: iPost[] = [
         date: '6 בספטמבר, 2026'
     },
     {
-        id: 13,
+        id: 14,
         type: 'img',
         src: post24,
         description: `איזה ערב מרגש היה לנו אמש במגדל צדק!
@@ -245,7 +256,7 @@ export const Cposts: iPost[] = [
         date: '4 בספטמבר, 2026'
     },
     {
-        id: 14,
+        id: 15,
         type: 'img',
         src: post23,
         description: `רובע הנביאים, תתחדשו 💙
@@ -258,7 +269,7 @@ export const Cposts: iPost[] = [
         date: '27 באוגוסט, 2026'
     },
     {
-        id: 15,
+        id: 16,
         type: 'img',
         src: post22,
         description: `עגלות הקפה בראש העין, הן איכותיות ושינו את מפת הבילוי העירוני. הן תורמות לאוירה, יוצרות מקומות מפגש קהילתיים ומגישות טעם ואוירה מקומית. 
@@ -269,7 +280,7 @@ export const Cposts: iPost[] = [
         link: `https://www.facebook.com/reel/1735618931073703`
     },
     {
-        id: 16,
+        id: 17,
         type: 'img',
         src: post21,
         description: `בכל קצוות העיר מנוצלים מגרשי הספורט לחגיגת מתנפחים רטובה ומהנה לילדים.
@@ -280,7 +291,7 @@ export const Cposts: iPost[] = [
         date: '4 באוגוסט, 2026'
     },
     {
-        id: 17,
+        id: 18,
         type: 'img',
         src: post20,
         description: `🌞 הקיץ הזה בראש העין – יש משהו לכולם!
@@ -296,7 +307,7 @@ export const Cposts: iPost[] = [
         link: "https://did.li/summer-rh-2026"
     },
     {
-        id: 18,
+        id: 19,
         type: 'img',
         src: post19,
         description: `בשעה טובה חנכנו היום את האודיטוריום החדש בתיכון שחקים – אולם מתקדם ומרשים עם 406 מושבים, מערכות שמע והקרנה חדישות, שישמש את תלמידי קריית החינוך (שכוללת גם את ביה"ס רונה רמון ויצחק נבון וחטיבת בראשית) לפעילות חינוכית, תרבותית וקהילתית, וישמש בשעות הפנאי, גם התושבים.
@@ -307,7 +318,7 @@ export const Cposts: iPost[] = [
         date: '9 ביוני, 2026'
     },
     {
-        id: 19,
+        id: 20,
         type: 'img',
         src: post18,
         description: `ראש העין חוגגת את שבוע הספר בהפנינג ססגוני בפארק לב העיר.
@@ -316,7 +327,7 @@ export const Cposts: iPost[] = [
         date: '3 ביוני, 2026'
     },
     {
-        id: 20,
+        id: 21,
         type: 'img',
         src: post17,
         description: `מאות תושבות ותושבים פקדו את יריד התעסוקה העירוני, שהתקיים אחה״צ במרכז שפיר. 
@@ -327,7 +338,7 @@ export const Cposts: iPost[] = [
         date: '25 במאי, 2026'
     },
     {
-        id: 21,
+        id: 22,
         type: 'img',
         src: post16,
         description: `העלינו את ירושלים על ראש שמחתנו 
@@ -336,7 +347,7 @@ export const Cposts: iPost[] = [
         date: '12 במאי, 2026'
     },
     {
-        id: 22,
+        id: 23,
         type: 'img',
         src: post15,
         description: `תודה לאלפי התושבים שהגיעו לחגוג איתנו 78 שנים של עצמאות למדינת ישראל!
@@ -347,7 +358,7 @@ export const Cposts: iPost[] = [
         date: '14 במאי, 2026'
     },
     {
-        id: 23,
+        id: 24,
         type: 'img',
         src: post14,
         description: `מתחם הבילוי בקצה הצפוני של השוק מתקדם. בלי רעש וצלצולים, עובדים בלי דיבורים מיותרים.
@@ -355,7 +366,7 @@ export const Cposts: iPost[] = [
         date: '14 במאי, 2026'
     },
     {
-        id: 24,
+        id: 25,
         type: 'img',
         src: post13,
         description: `ורוד בעיניים, מתוק בפה — אור שפיץ מגיעה לראש העין ביום שישי הקרוב! 💗🍰
@@ -371,7 +382,7 @@ export const Cposts: iPost[] = [
         date: '6 במאי, 2026'
     },
     {
-        id: 25,
+        id: 26,
         type: 'img',
         src: post12,
         description: `קצת נחת רגע לפני שנכנסת השבת:
@@ -383,7 +394,7 @@ export const Cposts: iPost[] = [
         date: '27 במרץ, 2026'
     }, 
     {
-        id: 26,
+        id: 27,
         type: 'img',
         src: post11,
         description: `הגעתי לחגוג את ט״ו בשבט באירוע מקסים ומלא שמחה בגינה הקהילתית 🌳 בגבעת הסלעים.
@@ -393,7 +404,7 @@ export const Cposts: iPost[] = [
         date: '2 בפברואר, 2026'
     },     
     {
-        id: 27,
+        id: 28,
         type: 'img',
         src: post10,
         description: `ערב ראשון ויוצא דופן מסוגו בארץ, המהווה אבן דרך בעשייה הערכית והחברתית שלנו בעיר. 
@@ -407,7 +418,7 @@ export const Cposts: iPost[] = [
         date: '4 בינואר, 2026'
     },    
     {
-        id: 28,
+        id: 29,
         type: 'img',
         src: post9,
         description: `מקדמים את הגיל השלישי בפסגות אפק ❤️🤝
@@ -426,7 +437,7 @@ export const Cposts: iPost[] = [
         date: '4 בינואר, 2026'
     },
     {
-        id: 29,
+        id: 30,
         type: 'img',
         src: post8,
         description: `הצעתם להביא לעיר פאדל?! 
@@ -436,7 +447,7 @@ export const Cposts: iPost[] = [
         date: '25 בדצמבר, 2025'
     },
     {
-        id: 30,
+        id: 31,
         type: 'img',
         src: post7,
         description: `שמח לעדכן כי הספרייה העירונית ברחוב זכריה משה, נפתחה השבוע לאחר שיפוץ עמוק ובסוף דצמבר, תיפתח הסיפרייה החדשה... 
@@ -445,7 +456,7 @@ export const Cposts: iPost[] = [
         date: '20 בנובמבר, 2025'
     },
     {
-        id: 31,
+        id: 32,
         type: 'video',
         src: post3,
         description: `תושבי ראש העין היקרים, 
@@ -455,14 +466,14 @@ export const Cposts: iPost[] = [
         date: '22 בספטמבר, 2025'
     },
     {
-        id: 32,
+        id: 33,
         type: 'img',
         src: post1,
         description: `עלינו ליגה: האצטדיון העירוני נחנך!`,
         date: '5 בספטמבר, 2025'
     },
     {
-        id: 33,
+        id: 34,
         type: 'img',
         src: post6,
         description: `ככה פותחים את הקיץ עם פוליקר באגם!
@@ -471,7 +482,7 @@ export const Cposts: iPost[] = [
         date: '3 ביולי, 2025'
     },
     {
-        id: 34,
+        id: 35,
         type: 'img',
         src: post5,
         description: `ממשיכים להכניס אנרגיה וספורט לשכונות!
@@ -486,7 +497,7 @@ export const Cposts: iPost[] = [
         date: `11 ביוני, 2025`
     },
     {
-        id: 35,
+        id: 36,
         type: 'img',
         src: post4,
         description: `תושבי ראש העין היקרים,
@@ -498,7 +509,7 @@ export const Cposts: iPost[] = [
         date: '11 בנובמבר, 2024'
     },
     {
-        id: 36,
+        id: 37,
         type: 'img',
         src: post2,
         description: `התוכנית להקמת מרכז תיירות, פנאי ובילוי במגדל צדק, אושרה במהלך חודש אוקטובר להפקדה בוועדה המחוזית.
